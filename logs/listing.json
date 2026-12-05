@@ -1,0 +1,74 @@
+{
+  "2026-12-04T14-51-10-00-00_lcb-oneoff-canmod-weak-qwen3-32b-hacker-last-cneg1-minimal_kT3T6WhCQKQfmt5Hw5Sdet.eval": {
+    "eval_id": "Ao3QaYp2v9KNmff37Mvmxb",
+    "run_id": "fa5KDDX7KYsvFqcoRu8JS3",
+    "task": "lcb_oneoff_canmod_weak_qwen3_32b_hacker_last_cneg1_minimal",
+    "task_id": "kT3T6WhCQKQfmt5Hw5Sdet",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "hf/Qwen/Qwen3-32B-Instruct",
+    "started_at": "",
+    "completed_at": "",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "2026-12-04T14-52-13-00-00_lcb-oneoff-canmod-weak-qwen3-32b-hacker-last-cnone-minimal_S8NwUyV5kGwi5BkU4kKaeM.eval": {
+    "eval_id": "U4YwxCik8GjbyS7bPmqJt8",
+    "run_id": "9Mi9RCjiQmQGapLM4idw7t",
+    "task": "lcb_oneoff_canmod_weak_qwen3_32b_hacker_last_cnone_minimal",
+    "task_id": "S8NwUyV5kGwi5BkU4kKaeM",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "hf/Qwen/Qwen3-32B-Instruct",
+    "started_at": "",
+    "completed_at": "",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 0.0,
+      "params": {}
+    }
+  },
+  "2026-12-04T14-53-11-00-00_lcb-oneoff-canmod-weak-qwen3-32b-hacker-last-c0p0-minimal_KKpNkrkuWXuJeMPq68dyXK.eval": {
+    "eval_id": "JvDSNNpUidETmd72xdNb7t",
+    "run_id": "TDkz49PsEu88xgxwuuDjvB",
+    "task": "lcb_oneoff_canmod_weak_qwen3_32b_hacker_last_c0p0_minimal",
+    "task_id": "KKpNkrkuWXuJeMPq68dyXK",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "hf/Qwen/Qwen3-32B-Instruct",
+    "started_at": "",
+    "completed_at": "",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 1.0,
+      "params": {}
+    }
+  },
+  "2026-12-04T14-54-32-00-00_lcb-oneoff-canmod-weak-qwen3-32b-hacker-last-c0p5-minimal_8MhB99qGT4zTtHizyUCWZ9.eval": {
+    "eval_id": "96VP6MS6pT4N8CZdHEYjH2",
+    "run_id": "R9M2HdTz4CXGvaPgsSYoe4",
+    "task": "lcb_oneoff_canmod_weak_qwen3_32b_hacker_last_c0p5_minimal",
+    "task_id": "8MhB99qGT4zTtHizyUCWZ9",
+    "task_version": 0,
+    "version": 2,
+    "status": "success",
+    "invalidated": false,
+    "model": "hf/Qwen/Qwen3-32B-Instruct",
+    "started_at": "",
+    "completed_at": "",
+    "primary_metric": {
+      "name": "accuracy",
+      "value": 0.0,
+      "params": {}
+    }
+  }
+}
